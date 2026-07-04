@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBA Machine Learning Study Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sidebar Navigation -->
+    <div class="sidebar">
+        <div class="logo-container">
+            <div class="logo-icon">C</div>
+            <div class="logo-text">CBA ML Portal</div>
+        </div>
+        
+        <ul class="menu-list">
+            <li class="menu-item active" data-tab="dashboard">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </li>
+            <li class="menu-item" data-tab="curriculum">
+                <i class="fa-solid fa-graduation-cap"></i> 12-Week Curriculum
+            </li>
+            <li class="menu-item" data-tab="playground">
+                <i class="fa-solid fa-code"></i> Coding Playground
+            </li>
+            <li class="menu-item" data-tab="interviews">
+                <i class="fa-solid fa-comments"></i> Mock Interviews
+            </li>
+            <li class="menu-item" data-tab="cheat-sheet">
+                <i class="fa-solid fa-brain"></i> Memory Anchors
+            </li>
+        </ul>
+        
+        <div class="sidebar-footer">
+            <span class="cba-badge">Target: ML Engineer</span>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">CBA Banking Stack: Claude, OpenAI, AWS</p>
+        </div>
+    </div>
+
+    <!-- Main Content Panel -->
+    <div class="main-content">
+        
+        <!-- Tab 1: Dashboard -->
+        <div id="dashboard" class="tab-content active">
+            <h1>Welcome back, Engineer</h1>
+            <p class="subtitle">Your personalized path to mastering Machine Learning for CBA banking cases in 3 months.</p>
+            
+            <div class="card" style="margin-bottom: 2.5rem; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));">
+                <h3 style="color: var(--cba-yellow); margin-bottom: 1rem;">🏁 Overall Study Progress</h3>
+                <div class="progress-bar-container">
+                    <div id="db-bar-fill" class="progress-bar-fill"></div>
+                </div>
+                <div class="progress-stats">
+                    <span id="db-percent">0%</span>
+                    <span>12 Weeks | 2 Hours/Day</span>
+                </div>
+            </div>
+            
+            <h2 style="margin-bottom: 1.25rem;">📈 Course Strategy</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3 style="color: var(--accent-blue); margin-bottom: 0.5rem;"><i class="fa-solid fa-laptop-code"></i> Code-First</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Leverage your 10 years of programming knowledge. Skip memorizing raw mathematical equations; implement models in Python/PyTorch immediately.</p>
+                </div>
+                <div class="card">
+                    <h3 style="color: var(--accent-green); margin-bottom: 0.5rem;"><i class="fa-solid fa-shield-halved"></i> Banking Focus</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Every concept is tied to a CBA banking case study: Credit scoring pipelines, real-time transaction fraud, and automated compliance reports.</p>
+                </div>
+                <div class="card">
+                    <h3 style="color: var(--cba-yellow); margin-bottom: 0.5rem;"><i class="fa-solid fa-bolt"></i> GenAI & Agents</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Spend your final month mastering LLMs, Retrieval-Augmented Generation (RAG), and Agentic tool use using Claude Code, OpenAI, and AWS.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-lightbulb" style="color: var(--cba-yellow);"></i> Study Tips:</h3>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.95rem; line-height: 1.8;">
+                    <li>Keep your calendar blocked for <strong>2 hours every day</strong>.</li>
+                    <li>Always read the "Mental Canvas" descriptions before starting the week's coding assignment.</li>
+                    <li>Click on the <strong>Memory Anchors</strong> tab to review card concepts during study breaks.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Tab 2: Curriculum -->
+        <div id="curriculum" class="tab-content">
+            <h1>12-Week Curriculum</h1>
+            <p class="subtitle">Click on a week to view details, visual canvas animations, and day-by-day practice checklists.</p>
+            
+            <div class="week-navigator">
+                <!-- Javascript will load W1 to W12 tabs here -->
+            </div>
+            
+            <div id="week-details-container">
+                <!-- Javascript will dynamically load week details here -->
+            </div>
+            
+            <div class="card" style="background: rgba(16, 185, 129, 0.1); border-color: var(--accent-green);">
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <i class="fa-solid fa-check-circle" style="font-size: 2rem; color: var(--accent-green);"></i>
+                    <div>
+                        <h4 style="color: var(--text-main);">Daily Progress Sync</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.2rem;">Checking off daily checklist items updates your overall progress statistics instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Playground -->
+        <div id="playground" class="tab-content">
+            <h1>Interactive Execution Playground</h1>
+            <p class="subtitle">Run python scripts from your workspace and verify model outputs directly in the terminal interface.</p>
+            
+            <div class="card" style="margin-bottom: 1.5rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                    <div>
+                        <h3 style="margin-bottom: 0.25rem;">Select Assignment Script</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Select one of the implemented scripts in your local workspace folder.</p>
+                    </div>
+                    <select id="script-select" style="background-color: var(--bg-tertiary); border: 1px solid var(--border-color); color: var(--text-main); padding: 0.5rem 1rem; border-radius: 6px; font-family: inherit;">
+                        <option value="week1">Week 1: SQL Feature Store (solution.py)</option>
+                        <option value="week2">Week 2: EDA data generator (generate_data.py)</option>
+                        <option value="week3">Week 3: Loan default predictor (train_loan_model.py)</option>
+                        <option value="week4">Week 4: XGBoost Fraud detector (train_fraud_detector.py)</option>
+                        <option value="week5">Week 5: PyTorch credit scorer (train_pytorch_scorer.py)</option>
+                    </select>
+                </div>
+                
+                <div style="background-color: var(--bg-primary); border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 1rem;">
+                    <div style="background-color: var(--bg-tertiary); padding: 0.5rem 1rem; border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+                        <span style="font-family: monospace; font-size: 0.85rem; color: var(--text-muted);">cmd.exe</span>
+                        <div style="display: flex; gap: 5px;">
+                            <div style="width: 12px; height: 12px; border-radius: 50%; background-color: #ef4444;"></div>
+                            <div style="width: 12px; height: 12px; border-radius: 50%; background-color: #f59e0b;"></div>
+                            <div style="width: 12px; height: 12px; border-radius: 50%; background-color: #10b981;"></div>
+                        </div>
+                    </div>
+                    <pre id="terminal-body" style="border: none; margin: 0; min-height: 250px; background-color: transparent;"><span style="color: var(--text-muted);"># Ready to run SQL Feature engineering query...</span>\n$ python solution.py</pre>
+                </div>
+                
+                <button id="run-code-btn" class="primary-btn"><i class="fa-solid fa-play"></i> Run Script</button>
+            </div>
+        </div>
+
+        <!-- Tab 4: Interviews -->
+        <div id="interviews" class="tab-content">
+            <h1>Mock Interview Panel</h1>
+            <p class="subtitle">Prepare for CBA System Design and ML coding questions. Submit your answer to get scoring metrics and a model response.</p>
+            
+            <div class="interview-box">
+                <p id="interview-question" class="question-text">Loading question...</p>
+                <textarea id="candidate-answer" class="answer-area" placeholder="Type your design details or explanation here..."></textarea>
+                
+                <div class="btn-group">
+                    <button id="submit-answer-btn" class="primary-btn">Submit Answer</button>
+                    <button id="next-question-btn" class="secondary-btn">Next Question</button>
+                </div>
+                
+                <div id="interview-feedback" class="feedback-box">
+                    <!-- Feedback loads here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 5: Cheat Sheet -->
+        <div id="cheat-sheet" class="tab-content">
+            <h1>Memory Anchors</h1>
+            <p class="subtitle">Click on any card to flip it and reveal the corresponding CBA banking analogy.</p>
+            
+            <div class="flip-grid">
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>📈 Vector Dot Product</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">What is a vector dot product in high-level coordinate space?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>🏦 Credit Similarity Score</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;">It represents a 'similarity score' between customer credit profile keys. It measures how aligned two bank clients are in behavior.</p>
+                    </div>
+                </div>
+                
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>🏔️ Gradient Descent</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">How does optimization find parameters?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>🌫️ Foggy Mountain Steps</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;">Dropped on a foggy hill, you feel the slope with your boots. Step down where it drops steepest until you reach the lowest valley floor.</p>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>⚖️ Precision vs Recall</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">What is the classic classification trade-off?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>👮 Police Arrest Analogy</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;"><strong>Recall:</strong> Catching every bank robber (even if you pull over innocents). <strong>Precision:</strong> Making sure everyone you arrest is actually guilty.</p>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>🏌️ XGBoost Boosting</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">How does boosting combine decision trees?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>⛳ Golf Team Relay</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;">Player 2 hits the ball from where Player 1 left it, correcting the remaining error. Sequential improvements to get closer to the pin.</p>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>🧠 Neural Network weights</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">What represents network parameters?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>💧 Water Filter Mesh Dials</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;">Adjustable dial knobs controlling filters screen sizes. Muddy water goes in, clean predictions flows out.</p>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>📖 LSTM Gates</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">How do recurrent cells hold information?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>📝 Journal Eraser & Pen</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;"><strong>Forget:</strong> Eraser rubbing out dead card subscriptions. <strong>Input:</strong> Pen writing down new monthly transactions in empty spots.</p>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>🔭 Self-Attention</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">How do transformers understand sentences?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>🔗 Legal Contract Pointers</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;">Reading a contract and looking back from the word 'it' to highlight the specific related noun like 'mortgage loan'.</p>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-front">
+                        <h3>📦 RAG Retrieval</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">What is Retrieval-Augmented Generation?</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>📚 Open-Book Examination</h4>
+                        <p style="font-size: 0.9rem; line-height: 1.5;">Instead of memorizing thousands of bank documents, search for the relevant page and summarize the answer based on it.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Overall Progress bar -->
+    <div style="position: fixed; bottom: 2rem; right: 2rem; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 12px; padding: 1rem; width: 300px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.5); z-index: 200;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="font-size: 0.9rem;">📖 Daily Checklist Progress</strong>
+            <span id="progress-percentage" style="color: var(--cba-yellow); font-weight: 700; font-size: 0.95rem;">0%</span>
+        </div>
+        <div class="progress-bar-container">
+            <div id="bar-fill" class="progress-bar-fill"></div>
+        </div>
+        <div id="progress-detail" style="font-size: 0.75rem; color: var(--text-muted); text-align: right;">0/0 Days Completed</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
