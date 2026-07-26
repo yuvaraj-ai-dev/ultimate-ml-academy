@@ -1,424 +1,171 @@
-# 🚀 Personalized 12-Week Machine Learning Engineer Roadmap
-### Custom-Tailored for: Commonwealth Bank of Australia (CBA) Banking Use Cases
-**Target Role:** Senior ML Engineer (GenAI, LLMs, Classical ML, and Agentic Systems)
-**Your Background:** 10+ Years Full-Stack Developer (.NET, Angular, Node.js, Next.js, Python beginner)
-**Availability:** 2 Hours/Day | **Timeline:** 12 Weeks (3 Months)
+# 🎓 Ultimate Machine Learning Engineer Academy
+### 🏦 Custom-Tailored for Commonwealth Bank of Australia (CBA) Financial & Banking Scenarios
+> **Target Role:** Senior Machine Learning Engineer (Classical ML, Deep Learning, and GenAI/Agentic Systems)  
+> **Your Background:** 10+ Years Software Engineering (.NET, Angular, Node.js, Next.js)  
+> **Study Plan:** 2 Hours/Day | 13-Topic Structured Curriculum
 
 ---
 
-## 🖥️ Interactive Premium Web Learning Portal (Next.js)
-We have expanded and upgraded the premium interactive learning portal located in `d:\Projects\Self-Courses\GenAI\learning-portal\` to include the full 90-day unified syllabus covering both Classical Machine Learning and Generative AI!
+## 🌐 Live Interactive Portal (Vercel)
 
-### To Launch the Premium Next.js Portal:
-1. Open a terminal in the folder: `d:\Projects\Self-Courses\GenAI\learning-portal\`
-2. Start the developer server:
+The entire interactive course textbook, daily quiz engines, visual concept flowcharts, and interactive sliders are hosted online!
+
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live_Academy_Portal-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ultimate-ml-academy.vercel.app/)
+
+### 💻 To Run the Learning Portal Locally:
+1. Open a terminal in the folder: `./learning-portal/`
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
    ```bash
    npm run dev
    ```
-3. Open your browser to: [http://localhost:3000](http://localhost:3000)
-
-*(Note: We also keep a lightweight fallback portal inside this folder. Run `python run_portal.py` to view it.)*
-
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 🧭 Executive Summary & Strategy
-You have a massive advantage: **10 years of strong software engineering experience**. You already know how to write clean code, design systems, debug, work with databases, and deploy applications.
-To transition to a senior ML Engineer role in **3 months**, we are compressing the **41-week academic certificate curriculum** into a **12-week high-impact engineering bootcamp**.
-
-### The Strategy: "Code-First, Concepts-Over-Memorization"
-*   **Leverage Developer Intuitions:** Translate ML jargon into standard programming concepts (e.g., *a weights matrix is just a config file with 100M floats; a tensor is just a high-performance multidimensional array*).
-*   **Memory Tricks & Visual Analogies:** Every complex mathematical or algorithmic concept is paired with a vivid real-world analogy, a mental canvas, and links to top-tier animation channels (like 3Blue1Brown and StatQuest) to bypass rote memorization.
-*   **CBA-Specific Context:** All datasets, projects, and SQL exercises are designed around banking use cases: fraud detection, credit scoring, transaction categorization, and financial report automation.
-*   **GenAI & Agentic Focus:** The final 4 weeks focus heavily on LLMs, RAG, and AI Agents to align with CBA's modern tech stack (Claude Code, OpenAI, AWS, GitHub Copilot).
-
----
-
-## 🗺️ The 12-Week Curriculum Overview
+## 🧭 Project Architecture & Blueprint
+This repository compiles a rigorous, **13-topic** custom bootcamp designed to bridge software engineering experience into machine learning expertise. Every topic features:
+*   **Why Mathematics is Required:** Intuitive vector, gradient, and statistics guides.
+*   **Real-Time Banking Scenario:** Practical production setups inside CBA's system.
+*   **Key Advantages & Disadvantages:** Production trade-offs and performance limits.
+*   **Interactive Simulation Playgrounds:** In-browser calculators to explore convergence, splits, and gate operations.
 
 ```mermaid
 gantt
-    title 12-Week ML Engineer Bootcamp
+    title 13-Topic ML Engineer Curriculum
     dateFormat  YYYY-MM-DD
     section Phase 1: Foundations
-    Math & SQL for ML           :active, w1, 2026-07-06, 7d
-    Python, Pandas & EDA        :w2, after w1, 7d
-    section Phase 2: Core ML
-    Regression & Classification  :w3, after w2, 7d
-    Ensembles (XGBoost) & Clusters:w4, after w3, 7d
-    section Phase 3: Deep Learning
-    PyTorch & Deep Networks      :w5, after w4, 7d
-    CNNs, RNNs & LSTMs          :w6, after w5, 7d
-    section Phase 4: GenAI & LLMs
-    Transformers & Fine-Tuning   :w7, after w6, 7d
-    RAG & Vector Databases       :w8, after w7, 7d
-    Agentic AI & Tool-Use        :w9, after w8, 7d
-    section Phase 5: Production & Capstone
-    MLOps & AWS Deployment       :w10, after w9, 7d
-    CBA Banking Capstone Project :w11, after w10, 7d
-    Interview Prep & Mock Panels :w12, after w11, 7d
+    1. Mathematics for ML          :active, t1, 2026-07-06, 7d
+    2. SQL & Data Engineering      :t2, after t1, 7d
+    3. Python Tools & EDA          :t3, after t2, 7d
+    4. ML Paradigms (5 Classes)    :t4, after t3, 7d
+    section Phase 2: Classical ML
+    5. Regression Models           :t5, after t4, 7d
+    6. Classification Metrics       :t6, after t5, 7d
+    7. Trees & Ensembles           :t7, after t6, 7d
+    8. XGBoost & SMOTE             :t8, after t7, 7d
+    section Phase 3: Deep Networks
+    9. Deep Learning & PyTorch     :t9, after t8, 7d
+    10. PyTorch Training Loops     :t10, after t9, 7d
+    11. Sequence Models & CNNs     :t11, after t10, 7d
+    section Phase 4: Modern AI
+    12. Transformers & LoRA        :t12, after t11, 7d
+    13. Production MLOps & Cloud   :t13, after t12, 7d
 ```
 
 ---
 
-## 🧠 Core Memory Anchor Sheet (Cheat Sheet)
-Keep these analogies in mind whenever you encounter these terms. You don't need to memorize the formulas; memorize the *concept story*.
+## 🧠 Core Memory Anchor Cheat-Sheet
+Master the *concept story* instead of rote memorization:
 
-| ML Concept | Jargon / Math Symbol | Real-World Analogy | Memory Trick / Mnemonic |
+| ML Concept | Jargon / Notation | Real-World Analogy | Memory Mnemonic |
 | :--- | :--- | :--- | :--- |
-| **Vector** | $[x, y, z]$ | A GPS coordinate + speed pointing to a destination. | **V**ector = **V**elocity + Direction. |
-| **Matrix** | Rows & Columns | A spreadsheet of customers. Matrix multiplication is like applying a batch tax rule to all accounts at once. | **M**atrix = **M**ulti-row Spreadsheet. |
-| **Gradient Descent** | $\theta = \theta - \alpha \nabla J(\theta)$ | Walking down a foggy mountain in the dark. You feel the slope with your feet and step downward. | **G**radient **D**escent = **G**o **D**own the hill. |
-| **Learning Rate ($\alpha$)** | $\alpha$ | Your step size down the mountain. Too big: you jump off the cliff. Too small: you take 100 years to reach the bottom. | **L**earning **R**ate = **L**ride **R**ange (Stride Length). |
-| **Overfitting** | High Variance | A student who memorizes past exam questions (with typos) but fails new questions. | **Over**fitting = **Over**-memorized. |
-| **Underfitting** | High Bias | A student who only memorizes *one* formula and tries to use it for everything. | **Under**fitting = **Under**-prepared. |
-| **Logistic Regression** | Sigmoid Function | A bouncer at the club gate. Decides if a customer is "In" ($1$) or "Out" ($0$). | **Log**istic = **Log**-in or **Log**-out (Binary). |
-| **XGBoost** | Gradient Boosting | A team of golf players. Player 2 hits the ball from where Player 1 left it, correcting the remaining distance (error). | **Boost**ing = **Boost**ing each other's mistakes. |
-| **Self-Attention** | Transformer | Reading a legal document: when you see "it", your eyes look back to "the loan agreement". | **Attention** = **Pay Attention** to related words. |
-| **RAG** | Vector Search + LLM | An open-book exam. Search the index for the page (Retriever) and write the answer (Generator). | **RAG** = **R**ead **A**nd **G**enerate. |
+| **Vector** | $[x_1, x_2, \dots, x_n]$ | A GPS coordinate + speed pointing to a destination. | **V**ector = **V**elocity + Direction. |
+| **Matrix** | Multi-dimensional grid | A customer spreadsheet. Matrix dot-product is like applying a batch tax rule at once. | **M**atrix = **M**ulti-row Spreadsheet. |
+| **Gradient Descent** | $\theta = \theta - \eta \nabla L(\theta)$ | Walking down a foggy mountain in the dark. You feel the slope with your boots and step downward. | **G**radient **D**escent = **G**o **D**own the slope. |
+| **Learning Rate ($\eta$)** | $\eta$ | Your step size down the mountain. Too big: you jump off a cliff. Too small: it takes 100 years. | **L**earning **R**ate = **L**ride **R**ange (Stride Length). |
+| **Overfitting** | High Variance | A student who memorizes past exam questions (including typos) but fails new ones. | **Over**fitting = **Over**-memorized. |
+| **Underfitting** | High Bias | A student who memorizes *only one* formula and tries to use it for everything. | **Under**fitting = **Under**-prepared. |
+| **Logistic Regression** | Sigmoid Function | A bouncer at a club gate. Decides if a customer is "In" ($1$) or "Out" ($0$). | **Log**istic = **Log**-in or **Log**-out (Binary). |
+| **XGBoost** | Gradient Boosting | A team of golf players. Player 2 hits the ball from where Player 1 left it, correcting the error. | **Boost**ing = **Boost**ing mistakes. |
+| **Self-Attention** | Softmax($\frac{QK^T}{\sqrt{d_k}}$)V | Reading a contract: when your eye sees "it", your brain links it back to "the mortgage agreement". | **Attention** = **Pay Attention** to words. |
+| **RAG** | Vector Index + LLM | An open-book exam. Search the index for the page (Retriever) and write the answer (Generator). | **RAG** = **R**ead **A**nd **G**enerate. |
 
 ---
 
-## 📅 Week-by-Week Detailed Plan (With Illustrations)
+## 📅 Topic-by-Topic Syllabus & Assignments
 
-### 📐 Week 1: Mathematics & Advanced SQL for ML
-* **Goal:** Master the core math underpinnings of ML without getting bogged down in proofs, and learn how to extract ML features from banking tables.
-* **Milestone:** Build a feature generation pipeline using SQL window functions.
+### 📐 Topic 1: Mathematics for ML
+*   **Core Focus:** Mastering linear algebra coordinates, derivatives, and Bayes conditional probabilities.
+*   **Banking Scenario:** Estimating transaction fraud likelihoods using conditional prior rates.
+*   **Math Rationale:** Gradient minimization requires partial derivatives of Loss functions with respect to weight parameters ($\frac{\partial L}{\partial w}$).
+*   **Visual Illustration:** [Convex optimization curve visualizer](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L9) showing steps towards global minimum ($w^*$).
+*   **Practical Assignment:** [SQL Transaction Feature Store](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week01_sql_features/README.md)
 
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Gradient Descent):** Imagine you are dropped on a dark, foggy mountain. You cannot see the valley floor, but you can feel the slope of the ground under your boots. To find safety at the bottom, you take a step in the direction where the slope goes down the steepest.
-*   **Visual Infographic:**
-    ![Gradient Descent](images/gradient_descent.png)
-*   **Highly Recommended Animations:**
-    *   🎥 [Essence of Linear Algebra - 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) (Excellent 3D animations of vectors, dot products, and transformations)
-    *   🎥 [Essence of Calculus - 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) (Visual guide to derivatives, slopes, and integration)
-    *   🎥 [Bayes Theorem Visualized - Veritasium](https://www.youtube.com/watch?v=R13BD8qKeTg) (Animated guide to conditional probability)
+### 🔲 Topic 2: SQL & Data Engineering
+*   **Core Focus:** Relational window queries, partitions, rollups, and rolling aggregations.
+*   **Banking Scenario:** Creating real-time risk flags for card accounts using sliding credit utilization.
+*   **Math Rationale:** Temporal sequence models require step-lagged values ($X_{t-1}, X_{t-2}$) structured through relational query offsets.
+*   **Visual Illustration:** [Window aggregation slide block diagram](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L38) representing `AVG(amount) OVER (ROWS 2 PRECEDING)`.
+*   **Practical Assignment:** [SQL Feature Store solution script](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week01_sql_features/solution.py)
 
-#### Daily Plan:
-*   **Day 1: Linear Algebra (Vectors & Matrices)**
-    *   *Practice:* Implement matrix multiplication in pure Python (nested loops) vs NumPy.
-*   **Day 2: Linear Algebra (Eigenvalues & Eigenvectors)**
-    *   *Practice:* Compute PCA manually on a $2\times2$ matrix.
-*   **Day 3: Calculus (Derivatives & Chain Rule)**
-    *   *Practice:* Manually calculate the derivative of a simple function ($y = 3x^2 + 5$) and implement it in code.
-*   **Day 4: Calculus (Gradients & Optimization)**
-    *   *Practice:* Write a simple gradient descent loop in Python to find the minimum of $f(x) = x^2 - 4x + 4$.
-*   **Day 5: Probability & Stats (Distributions)**
-    *   *Practice:* Generate normal distributions using NumPy and plot them.
-*   **Day 6: Probability & Stats (Bayes Theorem)**
-    *   *Practice:* Write a python function that calculates Bayes theorem for fraud cases.
-*   **Day 7: Advanced SQL for Feature Engineering**
-    *   *Practice:* Write a SQL query to calculate rolling 7-day average transaction volumes for credit cards.
+### 🐼 Topic 3: Python Tools & EDA
+*   **Core Focus:** Pandas indexing, NumPy vector speed optimizations, missing value imputations, and feature scaling.
+*   **Banking Scenario:** Standardizing highly skewed transaction files before training classifiers.
+*   **Math Rationale:** Z-Score scaling maps feature inputs to mean $\mu=0$ and standard deviation $\sigma=1$ to prevent large values from dominating gradients.
+*   **Visual Illustration:** [Data wrangling pipeline flowchart](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L70) showing Imputer, Encoder, and StandardScaler blocks.
+*   **Practical Assignment:** [Customer Churn EDA Dashboard using Streamlit](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week02_eda/README.md)
 
-**Weekly Case Study:** Fraud Detection Feature Store Design.
-**Assignment 1:** [SQL Transaction Feature Store](assignments/week01_sql_features/README.md)
+### 🧩 Topic 4: Machine Learning Paradigms
+*   **Core Focus:** Supervised, Unsupervised, Reinforcement, Semi-Supervised, and Self-Supervised/Transfer learning.
+*   **Banking Scenario:** Deciding whether to use labeled default history (supervised classification) or cluster hidden high-risk entities (unsupervised clustering).
+*   **Math Rationale:** Loss optimization changes: supervised targets minimize distance to labels, while clustering minimizes intra-cluster variance (Euclidean distance to centroids).
+*   **Visual Illustration:** [Supervised hyperplane boundary vs Unsupervised cluster centers](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L88) comparison.
 
----
+### 📉 Topic 5: Regression Models
+*   **Core Focus:** Linear, Ridge, Lasso, and Logistic regression models.
+*   **Banking Scenario:** Predicting continuous Customer Lifetime Value (CLV) and credit approval probabilities.
+*   **Math Rationale:** Sigmoid activation maps real value output $z$ to a probability space: $\sigma(z) = \frac{1}{1 + e^{-z}} \in [0, 1]$.
+*   **Visual Illustration:** [Logistic regression curve plot](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L112) with a 0.5 decision threshold.
+*   **Practical Assignment:** [Loan Default Predictor & Evaluator](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week03_regression_classification/README.md)
 
-### 🐼 Week 2: Python Data Engineering & Exploratory Data Analysis (EDA)
-* **Goal:** Master NumPy, Pandas, and visualization libraries to clean, transform, and analyze banking datasets.
-* **Milestone:** Build an interactive customer churn dashboard.
+### 🎯 Topic 6: Classification Metrics
+*   **Core Focus:** Precision, Recall, F1-Score, ROC-AUC, and Cost-Benefit Analysis (CBA) business thresholds.
+*   **Banking Scenario:** Aligning fraud alert sensitivity to reduce customer support calls while catching major scams.
+*   **Math Rationale:** The F1 score is the harmonic mean of precision and recall: $F_1 = 2 \cdot \frac{\text{Precision} \cdot \text{Recall}}{\text{Precision} + \text{Recall}}$.
+*   **Visual Illustration:** [Confusion matrix mapping grid](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L133) separating TP, FP, FN, and TN.
 
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Categorical Encoding):** Imagine a sorting board with slots labeled "Home Loan", "Car Loan", and "Personal Loan". When a customer record slides down, they fall only through the slot matching their loan type, setting it to 1, while other slots remain blocked at 0.
-*   **Highly Recommended Animations:**
-    *   🎥 [Pandas Tutorial - Corey Schafer](https://www.youtube.com/playlist?list=PL-osiE80TeTsWmV9i9c58mdDCSskIFdDS) (Clear visual walkthrough of Pandas operations)
-    *   🎥 [Data Visualizations & Histograms - StatQuest](https://www.youtube.com/watch?v=qBigTkJYF6g) (Visual explanation of data distributions)
+### 🌳 Topic 7: Trees & Ensembles
+*   **Core Focus:** Decision Trees, Bagging, Random Forest committee voters, and Gini impurity metrics.
+*   **Banking Scenario:** Building transparent decision pathways for lending approvals.
+*   **Math Rationale:** Tree splits maximize information gain by reducing node Gini impurity: $I_G(p) = 1 - \sum p_i^2$.
+*   **Visual Illustration:** [Parallel Random Forest consensus vote diagram](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L164).
 
-#### Daily Plan:
-*   **Day 1: NumPy & Vectorization**
-    *   *Practice:* Speed test: Pure Python loops vs NumPy vectorized operations for computing interest.
-*   **Day 2: Pandas DataFrames & Series**
-    *   *Practice:* Read a CSV of customer loan records. Filter customers with debt-to-income ratio > 40%.
-*   **Day 3: Data Cleaning & Wrangling**
-    *   *Practice:* Fill missing income values using median grouping by occupation.
-*   **Day 4: Categorical Encoding & Scaling**
-    *   *Practice:* Apply `OneHotEncoder` and `StandardScaler` from Scikit-Learn.
-*   **Day 5: Visualizing Bank Insights**
-    *   *Practice:* Create a correlation heatmap of features leading to loan defaults.
-*   **Day 6: Exploratory Data Analysis (EDA)**
-    *   *Practice:* Perform a full EDA notebook on CBA customer transaction logs.
-*   **Day 7: Preprocessing Pipelines**
-    *   *Practice:* Apply `ColumnTransformer` to assemble a clean pipeline.
+### ⚡ Topic 8: XGBoost & SMOTE
+*   **Core Focus:** Gradient Boosting Machines (GBM), SMOTE synthetic coordinate minority generation, and hyperparameter grids.
+*   **Banking Scenario:** Detecting rare fraud events (only 0.1% of transactions are fraudulent) using minority oversampling.
+*   **Math Rationale:** Sequential boosting updates predictions by fitting a new tree $h_t(x)$ to minimize residuals: $F_t(x) = F_{t-1}(x) + \eta h_t(x)$.
+*   **Visual Illustration:** [Sequential residual correction flowchart](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L189).
+*   **Practical Assignment:** [Credit Card Fraud Detection using XGBoost + SMOTE](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week04_fraud_xgboost/README.md)
 
-**Weekly Case Study:** Identifying customer churn indicators from credit card utilization.
-**Assignment 2:** [EDA & Churn dashboard using Streamlit](assignments/week02_eda/README.md)
+### 🧠 Topic 9: Deep Learning & PyTorch
+*   **Core Focus:** Feedforward neural layers, backpropagation calculations, weights, and biases.
+*   **Banking Scenario:** Classifying card transactions into nested categorization buckets.
+*   **Math Rationale:** Multilayer chain rule connects backpropagated loss gradients across weights: $\frac{\partial L}{\partial w_{ij}} = \frac{\partial L}{\partial a_j} \frac{\partial a_j}{\partial z_j} \frac{\partial z_j}{\partial w_{ij}}$.
+*   **Visual Illustration:** [Layer network node link diagram](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L214) with backpropagation paths.
+*   **Practical Assignment:** [PyTorch deep credit scorer starter script](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week05_pytorch/train_pytorch_scorer.py)
 
----
+### 🔁 Topic 10: PyTorch Training Loops
+*   **Core Focus:** Zero-gradient steps, forward steps, loss calculation, backward steps, and weight optimizations.
+*   **Banking Scenario:** Implementing training loops to optimize deep credit cards risk classifiers.
+*   **Math Rationale:** Gradient optimization updates weights via: $w \leftarrow w - \eta \cdot \text{optimizer\_step}(\nabla_w L)$.
+*   **Training Loop Mnemonic:** **Z**ero **F**orward **L**oss **B**ackward **S**tep (**Z**ebra **F**inds **L**ion **B**ehind **S**tone).
 
-### 📉 Week 3: Core ML: Regression & Classification
-* **Goal:** Master classical machine learning algorithms and understand how to evaluate them.
-* **Milestone:** Train a model to predict loan defaults and evaluate it under imbalanced conditions.
+### 📟 Topic 11: Sequence Models & CNNs
+*   **Core Focus:** Recurrent Networks, LSTM gates (Forget, Input, Output), and 2D image scanning filters.
+*   **Banking Scenario:** Forecasting future daily cash balances in vault ATM networks.
+*   **Math Rationale:** LSTMs preserve cell states $C_t$ over time by multiplying past state by forget gate vectors: $C_t = f_t \otimes C_{t-1} + i_t \otimes \tilde{C}_t$.
+*   **Visual Illustration:** [LSTM gate conveyor belt architecture diagram](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L245).
 
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (SVM Kernel Trick):** Imagine red and blue marbles mixed on a table. You cannot draw a straight line on the table to divide them. But if you slap the table, the marbles fly into the air (a 3D space). In mid-air, you can slide a flat sheet of paper (the hyperplane) between the red marbles and the blue ones.
-*   **Visual Infographic:**
-    ![SVM Hyperplane Trick](images/svm_hyperplane_trick.png)
-*   **Highly Recommended Animations:**
-    *   🎥 [Logistic Regression Visualized - StatQuest](https://www.youtube.com/watch?v=yIYKR4sgzI8) (Step-by-step visual on Sigmoid function classification)
-    *   🎥 [Support Vector Machines (SVM) - StatQuest](https://www.youtube.com/watch?v=efR1C6Bh3z0) (Excellent 3D animations of the kernel trick)
+### 🤖 Topic 12: Transformers & LoRA
+*   **Core Focus:** Self-Attention architectures, base model fine-tuning, and Low-Rank Adaptation (LoRA) matrices.
+*   **Banking Scenario:** Standardizing bank policies queries using secure, fine-tuned transformer APIs.
+*   **Math Rationale:** LoRA adapts frozen weight models ($W_0$) by inserting low-rank factorized matrices $A$ and $B$, optimizing only $W = W_0 + \frac{\alpha}{r} (B \times A)$.
+*   **Visual Illustration:** [Self-Attention QKV blocks vs PEFT LoRA matrices](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L268).
 
-#### Daily Plan:
-*   **Day 1: Linear Regression & CLV**
-    *   *Practice:* Fit a linear model using `LinearRegression` from Scikit-Learn.
-*   **Day 2: Regularization (Ridge & Lasso)**
-    *   *Practice:* Implement Ridge vs Lasso regression and observe coefficient shrinkage.
-*   **Day 3: Logistic Regression (Classification)**
-    *   *Practice:* Train a logistic regression model on credit card defaults.
-*   **Day 4: Classification Metrics**
-    *   *Practice:* Calculate precision and recall curves for an imbalanced dataset.
-*   **Day 5: Support Vector Machines (SVM)**
-    *   *Practice:* Use SVM with RBF kernel to classify non-linear spending categories.
-*   **Day 6: Naive Bayes**
-    *   *Practice:* Build a basic text classifier to categorize transaction descriptions (e.g., "WOOLWORTHS" -> Grocery).
-*   **Day 7: Cross-Validation & Hyperparameter Tuning**
-    *   *Practice:* Tune hyper-parameters of a loan risk classifier.
-
-**Weekly Case Study:** Designing a system that balances False Positives vs False Negatives in transaction alerts.
-**Assignment 3:** [Loan Default Predictor & Evaluator](assignments/week03_regression_classification/README.md)
+### 🚢 Topic 13: Production MLOps & Cloud
+*   **Core Focus:** Docker containerization, FastAPI server deployments, Amazon SageMaker endpoints, and PII redacting.
+*   **Banking Scenario:** Packaging an XGBoost fraud API inside container subnets compliant with APRA CPS 234 standards.
+*   **Math Rationale:** Deployments require latency evaluations, checking P99 response thresholds against throughput constraints ($QPS > 100$).
+*   **Visual Illustration:** [Docker FastAPI secure cloud subnet infrastructure pipeline](file:///d:/Projects/Self-Courses/Machine%20Learning/learning-portal/src/components/ui/ConceptDiagram.tsx#L291).
 
 ---
 
-### 🌲 Week 4: Advanced ML: Trees, Ensembles & Clustering
-* **Goal:** Master the absolute workhorse models of the banking industry: Decision Trees, Random Forests, and XGBoost, plus customer segmentation.
-* **Milestone:** Train an XGBoost model for credit risk assessment.
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Random Forest vs XGBoost):** 
-    *   *Random Forest:* 100 diverse financial advisors sitting in separate rooms, look at a loan application independently, and vote on approval (Parallel consensus).
-    *   *XGBoost:* A golf team where Player 1 hits the ball, Player 2 steps up and hits the ball from where Player 1's ball landed, correcting the remaining distance. Player 3 hits it from Player 2's spot, getting even closer to the hole (Sequential error correction).
-*   **Highly Recommended Animations:**
-    *   🎥 [Decision Trees Visualized - StatQuest](https://www.youtube.com/watch?v=7VeUPuFGJHk) (Animated step-by-step building)
-    *   🎥 [Random Forests Explained - StatQuest](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ) (Visualizing bagging and voting)
-    *   🎥 [XGBoost Details - StatQuest](https://www.youtube.com/watch?v=OtD8wVaFm6E) (Animated explanation of gradients and sequential trees)
-
-#### Daily Plan:
-*   **Day 1: Decision Trees**
-    *   *Practice:* Train and visualize a Decision Tree using `export_graphviz`.
-*   **Day 2: Random Forests**
-    *   *Practice:* Train a Random Forest classifier and output feature importances.
-*   **Day 3: Boosting & XGBoost / LightGBM**
-    *   *Practice:* Install XGBoost, set parameters, and fit credit risk data.
-*   **Day 4: Hyperparameter Tuning for Trees**
-    *   *Practice:* Use Optuna or RandomizedSearchCV to optimize an XGBoost credit scoring model.
-*   **Day 5: Unsupervised Learning: Clustering**
-    *   *Practice:* Perform K-Means customer segmentation.
-*   **Day 6: Dimensionality Reduction (PCA & t-SNE)**
-    *   *Practice:* Compress 50 credit card behavior features into 2 principal components.
-*   **Day 7: Handling Imbalanced Data (SMOTE)**
-    *   *Practice:* Train XGBoost with and without SMOTE and compare ROC-AUC scores.
-
-**Weekly Case Study:** Credit Card Fraud Detection Pipeline.
-**Assignment 4:** [Credit Card Fraud Detection using XGBoost + SMOTE](assignments/week04_fraud_xgboost/README.md)
-
----
-
-### 🔥 Week 5: Deep Learning & PyTorch
-* **Goal:** Understand neural networks and master PyTorch (the industry standard deep learning library).
-* **Milestone:** Build a custom neural network to predict customer credit scores.
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Neural Network as a Water Filter):** Imagine a water filtration plant. Muddy water (data) flows in from the top. It passes through several layers of mesh screens (hidden layers). Each screen has dials that control the mesh size (weights) and water pressure (biases). At the bottom, clean water (predictions) flows out. During training, if the output is muddy (high loss), you send a signal back up the pipe (backpropagation) to adjust the dials (weights).
-*   **Highly Recommended Animations:**
-    *   🎥 [But what is a neural network? - 3Blue1Brown](https://www.youtube.com/watch?v=aircAruvnKk) (Best 3D neural network visual animation ever created)
-    *   🎥 [Gradient Descent & Backpropagation Math - 3Blue1Brown](https://www.youtube.com/watch?v=IHZwWFHWa-w) (Animated visual proof of backpropagation)
-
-#### Daily Plan:
-*   **Day 1: Neural Network Anatomy & Backpropagation**
-    *   *Practice:* Write a simple neuron layer forward pass in pure NumPy.
-*   **Day 2: PyTorch Tensors & Autograd**
-    *   *Practice:* Create tensors, perform operations, and calculate gradients using `.backward()`.
-*   **Day 3: PyTorch Dataset & DataLoader**
-    *   *Practice:* Build a custom PyTorch dataset for customer credit details.
-*   **Day 4: Building a Neural Network**
-    *   *Practice:* Define a 3-layer feedforward network in PyTorch.
-*   **Day 5: Training Loop from Scratch**
-    *   *Mnemonic:* **Z**ero **F**orward **L**oss **B**ackward **S**tep (**Z**ebra **F**inds **L**ion **B**ehind **S**tone).
-    *   *Practice:* Write the training loop and monitor training loss.
-*   **Day 6: Regularization & Optimization**
-    *   *Practice:* Add dropout layers and compare convergence rates of SGD vs Adam.
-*   **Day 7: Model Evaluation & Serialization**
-    *   *Practice:* Save your trained PyTorch model and load it back for inference.
-
-**Weekly Case Study:** Deep Neural Network vs XGBoost for credit risk (Trade-offs in interpretability).
-**Assignment 5:** [PyTorch Deep Credit Scorer](assignments/week05_pytorch/README.md)
-
----
-
-### ⏱️ Week 6: Sequence Models (RNNs & LSTMs) & CNNs
-* **Goal:** Learn how to handle sequence and time-series data (like transaction histories or stock prices) and image data (OCR of bank checks).
-* **Milestone:** Build an LSTM model to predict future bank account balance.
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (LSTM cell):** Imagine a personal journal (cell state). Every day, you look at your new experiences. The **Forget Gate** acts like an eraser: it rubs out entries in your journal that are no longer useful (e.g. an expired subscription). The **Input Gate** is a pen: it writes down important new events in the empty spaces.
-*   **Highly Recommended Animations:**
-    *   🎥 [Convolutions (CNN) visual animations - 3Blue1Brown](https://www.youtube.com/watch?v=KuXjwB4LzSA) (Interactive graphics of scanning filters)
-    *   🎥 [RNN and LSTM Networks - Serrano.Academy](https://www.youtube.com/watch?v=UNmqgFMupMc) (Highly visual, cartoon/animated breakdown of cell states and gates)
-
-#### Daily Plan:
-*   **Day 1: Convolutional Neural Networks (CNNs)**
-    *   *Practice:* Build a simple CNN in PyTorch to classify handwritten digits (MNIST).
-*   **Day 2: Recurrent Neural Networks (RNNs)**
-    *   *Practice:* Implement a basic RNN layer forward step in NumPy.
-*   **Day 3: LSTMs & GRUs**
-    *   *Practice:* Create an `nn.LSTM` model in PyTorch.
-*   **Day 4: Data Preparation for Time-Series**
-    *   *Practice:* Prepare a sequence dataset from historical transaction data.
-*   **Day 5: Training an LSTM for Balance Forecasting**
-    *   *Practice:* Build and train an LSTM network to predict customer balances.
-*   **Day 6: Evaluating Time-Series Models**
-    *   *Practice:* Compare the LSTM performance against a simple moving average baseline.
-*   **Day 7: ONNX Model Export**
-    *   *Practice:* Export your LSTM to ONNX and run inference using Node.js or C#.
-
-**Weekly Case Study:** Predicting bank liquidity requirements using LSTM time-series models.
-**Assignment 6:** [Account Balance LSTM Forecast Engine](assignments/week06_lstm/README.md)
-
----
-
-### 🤖 Week 7: Transformers & Fine-Tuning LLMs
-* **Goal:** Master the Transformer architecture (the backbone of modern LLMs) and learn how to fine-tune Hugging Face models.
-* **Milestone:** Fine-tune a BERT-like model to classify financial news/tweets into sentiment scores.
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Self-Attention):** When you read a financial news sentence: *"The bank approved the loan because it was secure"*, your eyes jump between words. When your eyes look at the word *"it"*, self-attention draws a thick glowing connection back to the noun *"loan"*, but if the sentence said *"because it was profitable"*, the line might connect more strongly to *"bank"*. It calculates connection weights between all words.
-*   **Highly Recommended Animations:**
-    *   🎥 [Attention & Transformers Visualized - 3Blue1Brown](https://www.youtube.com/watch?v=eMlx5fFNoYc) (Stunning 3D animations of embeddings, attention matrices, and transformers)
-    *   🎥 [GPT from Scratch - Andrej Karpathy](https://www.youtube.com/watch?v=kCc8FmEb1nY) (Excellent coding walkthrough drawing blocks step-by-step)
-
-#### Daily Plan:
-*   **Day 1: Self-Attention & Transformers**
-    *   *Practice:* Write self-attention math in pure PyTorch (Softmax(QK^T/sqrt(d))V).
-*   **Day 2: Hugging Face Ecosystem**
-    *   *Practice:* Use the `transformers` pipeline for sentiment analysis and entity extraction on banking emails.
-*   **Day 3: BERT vs GPT Architectures**
-    *   *Practice:* Compare outputs of BERT embeddings vs GPT generation.
-*   **Day 4: Fine-Tuning with HF Trainer**
-    *   *Practice:* Set up a script to fine-tune DistilBERT on financial sentiment data.
-*   **Day 5: Parameter-Efficient Fine-Tuning (PEFT/LoRA)**
-    *   *Practice:* Use the `peft` library to configure a LoRA adapter for a model.
-*   **Day 6: Model Quantization**
-    *   *Practice:* Load a model in 4-bit precision using `bitsandbytes`.
-*   **Day 7: Evaluation & Model Hub**
-    *   *Practice:* Calculate accuracy and confusion matrix for your fine-tuned model.
-
-**Weekly Case Study:** Auto-routing customer service tickets at CBA based on inquiry text.
-**Assignment 7:** [Financial Sentiment Classifier via BERT Fine-tuning](assignments/week07_transformers/README.md)
-
----
-
-### 📚 Week 8: Retrieval-Augmented Generation (RAG) & Vector Databases
-* **Goal:** Build search systems that query private bank documents (mortgage rules, compliance files) and use LLMs to answer questions accurately without hallucinations.
-* **Milestone:** Build a QA system over CBA's Product Disclosure Statements (PDS).
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Vector Search & Embeddings):** Imagine a massive, starry galaxy (3D space). Every document is a star placed in this galaxy based on its meaning. All mortgage documents cluster together in a bright blue nebula on the left, while credit cards cluster in a yellow nebula on the right. When a user asks a question, we launch a probe into the galaxy and find the nearest 3 stars (document chunks) to retrieve the answer.
-*   **Highly Recommended Animations:**
-    *   🎥 [Vector Embeddings - Cohere](https://www.youtube.com/watch?v=gQddtTbbGz8) (Interactive visual illustrations of document vectors)
-    *   🎥 [Retrieval-Augmented Generation (RAG) Architecture - LangChain](https://www.youtube.com/watch?v=tcqEUSNCn8I) (Clean schematic animation of the RAG pipeline)
-
-#### Daily Plan:
-*   **Day 1: Vector Embeddings & Vector Stores**
-    *   *Practice:* Generate embeddings using OpenAI API/HuggingFace and save them in ChromaDB/Pinecone.
-*   **Day 2: Chunking Strategies**
-    *   *Practice:* Write a custom Python script to split PDF text into semantic blocks.
-*   **Day 3: LlamaIndex & LangChain Basics**
-    *   *Practice:* Load a folder of financial PDFs and query them in 10 lines of code.
-*   **Day 4: Advanced RAG: Hybrid Search**
-    *   *Practice:* Implement a hybrid search query in ChromaDB.
-*   **Day 5: Advanced RAG: Re-ranking**
-    *   *Practice:* Add a re-ranking step to your LlamaIndex pipeline.
-*   **Day 6: Sentence Window Retrieval**
-    *   *Practice:* Set up sentence-window indexing in LlamaIndex.
-*   **Day 7: Evaluating RAG Pipelines**
-    *   *Practice:* Run evaluation metrics over a test set of bank Q&As.
-
-**Weekly Case Study:** Building a compliance QA bot that must not hallucinate policy rules.
-**Assignment 8:** [CBA Product Disclosure Statement (PDS) QA Bot](assignments/week08_rag/README.md)
-
----
-
-### 🕵️ Week 9: Agentic AI & Tool-Use
-* **Goal:** Build autonomous agents that can plan, execute SQL queries, analyze data, and build dashboards with minimal human intervention.
-* **Milestone:** Build a SQL-speaking agent that generates financial reports and plots charts.
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (ReAct Loop):** Think of an agent like a detective at a desk with a notepad. They write a **Thought** (*"I need to sum accounts by state"*). They make an **Action** (*"Call DB Query Tool"*). They look at the **Observation** (*"SQL output: NSW=$2M, VIC=$1M"*). They write the next **Thought** (*"Now I must plot a bar chart"*), and repeat the cycle until done.
-*   **Highly Recommended Animations:**
-    *   🎥 [LLM Agents & Tool Use - LangChain](https://www.youtube.com/watch?v=hM_c97FwZDU) (Animations illustrating planning, function calling, and execution)
-
-#### Daily Plan:
-*   **Day 1: The ReAct Framework (Reason + Act)**
-    *   *Practice:* Write a simple ReAct loop manually in python using raw OpenAI API calls.
-*   **Day 2: Tool-Calling (Function Calling)**
-    *   *Practice:* Define custom calculator and database querying tools that Claude/GPT can call.
-*   **Day 3: Building Agents with LangChain/LangGraph**
-    *   *Practice:* Implement an agent that routes inquiries between a support database and human handoff.
-*   **Day 4: SQL Agent (Automated Reporting)**
-    *   *Practice:* Connect an agent to a SQLite banking database.
-*   **Day 5: Multi-Agent Systems (CrewAI / AutoGen)**
-    *   *Practice:* Define a crew to produce a formatted weekly financial newsletter from data.
-*   **Day 6: Agent Guardrails & Prompt Injection Defense**
-    *   *Practice:* Implement system prompt guardrails and check input/output using a regex/LLM validator.
-*   **Day 7: Autonomy & Human-in-the-Loop**
-    *   *Practice:* Add a manual approval check before an agent executes a SQL write operation.
-
-**Weekly Case Study:** Self-executing Reporting Agent for CBA Risk teams.
-**Assignment 9:** [FinSight: Natural Language SQL Reporting Agent](assignments/week09_agentic_sql/README.md)
-
----
-
-### 🚢 Week 10: MLOps, AWS, & Deployment
-* **Goal:** Deploy models into production, containerize applications, and build monitoring systems using AWS (CBA's cloud standard).
-* **Milestone:** Deploy a fraud prediction API to a mock AWS service (using local environments simulating AWS).
-
-#### 🧠 Visual Explanations & Animations:
-*   **Mental Canvas (Docker Containers):** Imagine you are shipping delicate computer parts across the ocean. Instead of wrapping them in loose boxes that might get crushed depending on the ship's hold, you place them inside a standard heavy steel shipping container. The container fits perfectly on any cargo ship, truck, or train on earth. A Docker container is a standard software box that runs the same on your laptop, a testing server, or AWS cloud.
-*   **Highly Recommended Animations:**
-    *   🎥 [Docker Visualized - TechWorld with Nana](https://www.youtube.com/watch?v=3c-iBn73dDE) (Animated guide to Docker files, layers, and runtimes)
-    *   🎥 [AWS SageMaker Infrastructure - Amazon Web Services](https://www.youtube.com/watch?v=HCN9s-4tIq0) (Animated overview of ML deployment models)
-
-#### Daily Plan:
-*   **Day 1: FastAPI for ML APIs**
-    *   *Practice:* Wrap your Week 4 XGBoost model in a FastAPI endpoint `/predict_fraud`.
-*   **Day 2: Dockerizing ML Models**
-    *   *Practice:* Dockerize your FastAPI application and test it locally.
-*   **Day 3: AWS SageMaker Basics**
-    *   *Practice:* Write a Boto3 Python script to upload a model artifact to S3 and define a SageMaker configuration.
-*   **Day 4: Serverless ML (AWS Lambda)**
-    *   *Practice:* Package an XGBoost model into an AWS Lambda container image.
-*   **Day 5: Monitoring & Data Drift**
-    *   *Practice:* Use EvidentlyAI to generate a data drift report for banking transactions.
-*   **Day 6: CI/CD for Machine Learning**
-    *   *Practice:* Create a `.github/workflows/ml-ci.yml` pipeline that runs unit tests on model predictions.
-*   **Day 7: Performance Optimization**
-    *   *Practice:* Optimize your FastAPI server to handle 100 concurrent requests.
-
-**Weekly Case Study:** Deploying high-throughput fraud screening APIs.
-**Assignment 10:** [Dockerized FastAPI SageMaker-style deployer](assignments/week10_mlops/README.md)
-
----
-
-## 🛠️ Tools & Libraries Setup
-To get started, make sure you have the following installed on your machine:
-```bash
-# Install core Python libraries
-pip install numpy pandas scikit-learn matplotlib seaborn plotly xgboost lightgbm
-
-# Install Deep Learning
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118 # (or CPU variant)
-
-# Install LLM & Agent libraries
-pip install transformers peft bitsandbytes datasets langchain llama-index langchain-openai langchain-anthropic
-
-# Install API & Dashboard tools
-pip install fastapi uvicorn pydantic streamlit
-```
-
----
-
-## 🧗 Action Items to Begin
-1. Review this **`README.md`** file.
-2. We have generated the starter workspaces for your assignments! Navigate to your local folder to get started with **Week 1**.
-3. Set your calendar: Block out **2 hours per day** (e.g., 7:00 AM - 9:00 AM or 8:00 PM - 10:00 PM) for deep learning.
-4. Let's do this! Post your progress to your team or peers. You're going to make a great ML Engineer.
+## 🧗 Quick Start Checklist
+1.  **Explore the Academy Portal:** Open [ultimate-ml-academy.vercel.app](https://ultimate-ml-academy.vercel.app/) and review the lesson blocks.
+2.  **Complete Week 1 Assignments:** Run [setup_db.py](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week01_sql_features/setup_db.py) to initialize your database, then construct your SQL features in [solution.py](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week01_sql_features/solution.py).
+3.  **Run Streamlit EDA:** Run [churn_app.py](file:///d:/Projects/Self-Courses/Machine%20Learning/assignments/week02_eda/churn_app.py) in Week 2 to launch your interactive dashboard.
+4.  **Set Your Daily Block:** Dedicate 2 hours per day. Leverage your 10+ years of programming experience to fly through Python and data formatting, and spend your time mastering statistical models and optimization details.
